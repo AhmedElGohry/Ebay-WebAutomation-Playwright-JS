@@ -1,0 +1,6 @@
+{
+  "searchTerm": "mazda mx-5",
+  "expectedBaseUrl": "https://www.ebay.com/",
+  "expectedFilterSection": "Transmission",
+  "expectedFilterValue": "Manual"
+}
